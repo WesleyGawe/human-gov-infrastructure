@@ -1,4 +1,4 @@
 variable "states" {
-  description = "A list of state names"
-  default     = ["california"]
+  description = "The list of state names"
+  default     = ["california", "florida", "nevada"]
 }
